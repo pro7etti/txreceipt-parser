@@ -1,0 +1,14 @@
+[project]
+name = "txreceipt-parser"
+version = "0.1.0"
+description = "Parse transaction receipts and report gas used and log counts."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Hannah Walker" }]
+license = { text = "MIT" }
+
+[project.scripts]
+receipt = "receipt_parser.cli:main"
+
+[tool.setuptools]
+packages = ["receipt_parser"]
